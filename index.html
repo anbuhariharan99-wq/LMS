@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Library Management System</h1>
+
+    <div class="form">
+
+        <input
+            type="number"
+            id="bookId"
+            placeholder="Book ID">
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Book Title">
+
+        <input
+            type="text"
+            id="author"
+            placeholder="Author Name">
+
+        <input
+            type="number"
+            id="price"
+            placeholder="Price">
+
+        <button id="addBtn">
+            Add Book
+        </button>
+
+    </div>
+
+    <br>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Book">
+
+    <br><br>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Price</th>
+            <th>Action</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="bookTable">
+
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <h3>Total Books :
+        <span id="total">0</span>
+    </h3>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
